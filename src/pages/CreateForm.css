@@ -1,0 +1,55 @@
+.CreateForm {
+    display: flex;
+    justify-content: center;
+    border-radius: 1em;
+}
+
+.CreateForm form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 10px;
+}
+
+.CreateForm .Title {
+    margin: 0.5em;
+    border-width: 0px 0px 1px 0px;
+    font-size: 1.5em;
+    background-color: inherit;
+}
+
+.CreateForm .Title:focus {
+    outline: none;
+    border-width: 0px 0px 2px 0px;
+}
+
+.CreateForm .Description {
+    margin: 0.5em;
+    height: 1.5em;
+    border-width: 0px 0px 1px 0px;
+    background-color: inherit;
+}
+
+.CreateForm .Description:focus {
+    outline: none;
+    border-width: 0px 0px 1px 0px;
+}
+
+.Navbar {
+    background-color: var(--primary-btn-color);
+    position: fixed;
+    top: 40vh;
+    right: 5px;
+    padding: 10px 0px;
+    border-radius: 5px;
+}
+
+.CreateForm .FormDetails {
+    border: solid var(--primary-border-color);
+    border-width: 10px 1px 1px 1px;
+    border-radius: var(--primary-border-radius);
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    width: calc(100% - 20px);
+}

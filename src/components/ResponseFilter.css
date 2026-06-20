@@ -1,0 +1,18 @@
+.ResponseFilter {
+    display: flex;
+    justify-content: space-between;
+}
+
+.ResponseFilter {
+    width: 70vw;
+    max-width: 1000px;
+}
+
+.ResponseFilter input, select, button {
+    padding: 0.5em;
+    border-radius: var(--primary-border-radius);
+    border: 1px solid var(--primary-border-color);
+    background-color: transparent;
+    outline: none;
+    color: gray;
+}

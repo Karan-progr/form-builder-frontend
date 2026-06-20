@@ -1,0 +1,29 @@
+.ResponseThumbnail{
+    display: grid;
+    grid-template-columns: "1fr 1fr 1fr";
+    grid-template-areas: "uid uid uid"
+                        "date time resId";
+    border: 2px solid var(--primary-border-color);
+    margin: 1em 0px;
+    padding: 0.5em;
+    border-radius: var(--primary-border-radius);
+}
+
+.uid {
+    grid-area: uid;
+    margin: 0px;
+    margin-bottom: 5px;
+    color: var(--primary-border-color);
+}
+
+.date{
+    grid-area: date;
+}
+
+.resId{
+    grid-area: resId;
+}
+
+.time{
+    grid-area: time;
+}

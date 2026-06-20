@@ -1,0 +1,36 @@
+.popup {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.border-box {
+    border: 2px solid var(--primary-border-color);
+    padding: 2em;
+    border-radius: 20px;
+    background-color: white;
+    box-shadow: 2px 2px 10px 2px;
+}
+
+.popup p {
+    border: 1px solid rgba(128, 128, 128, 0.411);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.popup h1 {
+    margin: 0px;
+}
+
+.popup p button {
+    background-color: transparent;
+    border: 1px solid rgba(128, 128, 128, 0.411);
+    margin-left: 5px;
+    height: 2em;
+    border-radius: 4px;
+}
+
+.popup p button:hover {
+    cursor: pointer;
+}

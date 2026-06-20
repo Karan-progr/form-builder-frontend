@@ -1,0 +1,12 @@
+.Successfull {
+    display: flex;
+    align-items: center;
+    height: 30vh;
+}
+
+.Successfull h1 {
+    border: 2px solid var(--primary-border-color);
+    padding: 2em;
+    border-radius: var(--primary-border-radius);
+    background-color: var(--primary-border-color);
+}

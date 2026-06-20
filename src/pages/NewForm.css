@@ -1,0 +1,10 @@
+.NewForm {
+    width: 70vw;
+    max-width: 800px;
+}
+
+@media (max-width: 600px) {
+    .NewForm {
+        width: 100%;
+    }
+}

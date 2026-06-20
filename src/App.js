@@ -1,25 +1,20 @@
-import logo from './logo.svg';
-import './App.css';
+import { Routes, Route } from "react-router-dom";
+import NewForm from "./pages/NewForm";
+import FormIdPage from "./pages/FormIdPage";
+import GetForm from "./pages/GetForm"
+import Successfull from "./pages/Successfull";
+import Responses from "./pages/Responses";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+    <Routes>
+      <Route path="/create-form" element={<NewForm/>}/>
+      <Route path="/show-form-url/:FormId" element={<FormIdPage />}/>
+      <Route path="/get-form/:FormId" element={<GetForm/>}/>
+      <Route path="/submitted" element={<Successfull />}></Route>
+      <Route path="/get-response" element={<Responses />}></Route>
+    </Routes>
+  )
 }
 
 export default App;

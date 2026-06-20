@@ -1,0 +1,95 @@
+.Question {
+    display: grid;
+    grid-template-columns: 2em 1fr;
+    grid-template-areas: "Q-no Q"
+                        "Ans Ans";
+    margin: 10px;
+    border: solid var(--primary-border-color);
+    border-width: 1px 1px 10px 10px;
+    padding: 20px;
+    border-radius: var(--primary-border-radius);
+}
+
+.Question .Qno {
+    grid-area: Q-no;
+}
+
+.Question h2 {
+    grid-area: Q;
+    margin: 0px;
+    margin-bottom: 10px;
+}
+
+.Answer {
+    border: none;
+    border-bottom: 2px dotted black;
+    grid-area: Ans;
+    background-color: transparent;
+}
+
+.Answer:focus {
+    outline: none;
+}
+
+.Answer:hover {
+    cursor: text;
+}
+
+.SubmitBtn {
+    height: fit-content;
+    margin: 0px 10px;
+    padding: 3px;
+    background-color: var(--primary-btn-color);
+    border: 1px solid black;
+    box-shadow: 1px 1px 5px 0px;
+    transition: all 0.5s ease;
+    font-size: 1.5em;
+    border-radius: 5px;
+    align-self: flex-end;
+}
+
+.QAndA {
+    display: flex;
+    flex-direction: column;
+}
+
+.SubmitBtn:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.Name {
+    width: 10rem;
+    border: none;
+    border-bottom: 1px dotted black;
+    margin-left: 1em;
+    font-size: 1.2em;
+    background-color: transparent;
+}
+
+.Name:focus {
+    outline: none;
+    border-bottom: 2px solid black;
+}
+
+.QAndA .box {
+    font-size: 1em;
+}
+
+.QAndA label {
+    margin-left: 0.5em;
+    margin: 6px;
+}
+
+.QAndA input {
+    height: 1.2em;
+    margin: 8px;
+}
+
+.QAndA label:hover {
+    cursor: pointer;
+}
+
+.QAndA input:hover {
+    cursor: pointer;
+}

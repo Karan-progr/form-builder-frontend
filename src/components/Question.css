@@ -1,0 +1,75 @@
+.QuestionCard {
+    display: grid;
+    grid-template-columns: 2em 1fr 0.5fr;
+    grid-template-areas: "Qno Q type"
+                        "Ans Ans Ans";
+    align-items: center;
+    gap: 5px;
+    padding-left: 0px;
+    margin: 10px;
+    border: solid var(--primary-border-color);
+    border-width: 1px 1px 10px 10px;
+    border-radius: var(--primary-border-radius);
+
+    opacity: 0;
+    transform: translateY(100px);
+
+    animation: slideUp 0.6s ease forwards;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.QuestionCard h2 {
+    text-align: center;
+}
+
+.QuestionCard textarea {
+    height: 2em;
+    background-color: rgba(128, 128, 128, 0.075);
+    border: none;
+    border-bottom: 1px solid black;
+    padding: 0.5em;
+    font-size: 1.4em;
+    grid-area: Q;
+    width: 80%;
+    resize: none;
+}
+
+.QuestionCard textarea:focus {
+    outline: none;
+}
+
+.QuestionCard p {
+    border-bottom: 2px dotted black;
+    width: 80%;
+    margin-left: 1rem;
+    grid-area: Ans;
+}
+
+.type {
+    grid-area: type;
+    width: 90%;
+    padding: 0.3em;
+    cursor: pointer;
+    border-radius: var(--primary-border-radius);
+    border: none;
+    outline: none;
+}
+
+.type option {
+    border: none;
+}
+
+.Options {
+    grid-area: Ans;
+}

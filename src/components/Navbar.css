@@ -1,0 +1,16 @@
+.Navbar {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    z-index: 10;
+}
+
+.Navbar button {
+    font-size: 2em;
+    background-color: var(--primary-btn-color);
+    border: none;
+}
+
+.Navbar button:hover {
+    cursor: pointer;
+}

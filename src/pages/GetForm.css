@@ -1,0 +1,15 @@
+.FormDetails {
+    width: 70vw;
+    max-width: 800px;
+}
+
+.FormDetails h1, p{
+    margin: 1rem;
+}
+
+@media (max-width: 600px) {
+    .FormDetails {
+        max-width: 100%;
+        width: 100vw;
+    }
+}
