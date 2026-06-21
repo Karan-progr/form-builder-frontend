@@ -4,6 +4,7 @@ import FormIdPage from "./pages/FormIdPage";
 import GetForm from "./pages/GetForm"
 import Successfull from "./pages/Successfull";
 import Responses from "./pages/Responses";
+import Select from "./components/Select";
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
       <Route path="/get-form/:FormId" element={<GetForm/>}/>
       <Route path="/submitted" element={<Successfull />}></Route>
       <Route path="/get-response" element={<Responses />}></Route>
+      <Route path="/rough" element={<Select />}></Route>
     </Routes>
   )
 }

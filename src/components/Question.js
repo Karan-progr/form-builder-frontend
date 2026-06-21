@@ -1,7 +1,9 @@
-import Choice from './Choice';
+import Select from './Select';
 import './Question.css'
+import Choice from './Choice'
 import { useState } from 'react';
 function Question (props) {
+
 
     return (
         <div onClick={() => props.setActiveQuestion(props.question.q_id)} className="QuestionCard" style={{
@@ -19,26 +21,22 @@ function Question (props) {
                     :q
                 )
             )
-        }></textarea>
-        <select className='type' value={props.question.type} onChange={(e) => {
-            
-            props.setQuestions( prev => prev.map(q =>
-                q.q_id === props.question.q_id
-                ?{...q, type:e.target.value}
-                :q
-            ))
-            
-            
-            props.question.type = e.target.value
-            console.log (props.question.type)
-        }}>
-            <option value="shortAnswer">Short Answer</option>
-            <option value="multipleChoice">Multiple Choice</option>
-        </select>
+        } ref={(el) => {
+            props.inputRef.current[props.question.q_id] = el;
+        }}></textarea>
+        <Select options={["Short Answer", "Multiple Choice"] } value = {props.question.type} onChange = {(type) => {
+            props.setQuestions(prev => 
+                prev.map(q =>
+                    q.q_id === props.question.q_id
+                    ?{...q, type:type}
+                    :q
+                )
+            )
+        }}/>
         {
             props.question.type === "shortAnswer"
-            ?<p>Short Answer</p>
-            :<Choice className="Choice" setQuestions = {props.setQuestions} questions = {props.questions} question = {props.question}/>
+            ?<p class>Short Answer</p>
+            :<Choice inputRef = {props.inputRef} className="Choice" setQuestions = {props.setQuestions} questions = {props.questions} question = {props.question}/>
         }
         </div>
     )

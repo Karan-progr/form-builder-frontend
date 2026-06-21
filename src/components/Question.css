@@ -8,14 +8,14 @@
     padding-left: 0px;
     margin: 10px;
     border: solid var(--primary-border-color);
-    border-width: 1px 1px 10px 10px;
+    border-width: 1px 1px 1px 10px;
     border-radius: var(--primary-border-radius);
 
     opacity: 0;
     transform: translateY(100px);
 
     animation: slideUp 0.6s ease forwards;
-}
+} 
 
 @keyframes slideUp {
     from {
@@ -35,7 +35,7 @@
 
 .QuestionCard textarea {
     height: 2em;
-    background-color: rgba(128, 128, 128, 0.075);
+    background-color: rgba(128, 128, 128, 0.233);
     border: none;
     border-bottom: 1px solid black;
     padding: 0.5em;

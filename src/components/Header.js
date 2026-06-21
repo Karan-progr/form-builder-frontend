@@ -5,6 +5,12 @@ import API_URL from "../config";
 function Header (props) {
 
     const navigate = useNavigate();
+    const inputRef = props.inputRef;
+
+    function highLight(element) {
+        element.focus();
+        element.style.borderColor = "red";
+    }
 
     async function handleSubmit() { 
         console.log({
@@ -12,6 +18,32 @@ function Header (props) {
             "description": props.formDetails[1],
             "questions":props.Questions
         }, console.log (typeof props.Questions))
+
+
+        if(props.formDetails[0].trim() === "" ){
+            highLight(inputRef.current.title);
+            return;
+        }
+
+        if(props.formDetails[1].trim() === "" ){
+            highLight(inputRef.current.description)
+            return;
+        }
+
+        for (const question of props.Questions) {
+            if (question.question.trim() === "") {
+                inputRef.current[question.q_id]?.focus();
+                return;
+            }
+
+            for (const option of question.options) {
+                if (option.trim() === "") {
+                    alert("An option is empty");
+                    return;
+                }
+            }
+        }
+
         const res = await fetch(`${API_URL}/create-form`,{
             method:"POST",
             headers:{
@@ -21,45 +53,6 @@ function Header (props) {
                 "title":props.formDetails[0],
                 "description": props.formDetails[1],
                 "questions":props.Questions
-                    // "title": "General Knowledge Quiz",
-                    // "description": "Basic MCQ and Short Answer Questions",
-                    // "questions": [
-                    //     {
-                    //         "q_id": 1,
-                    //         "type": "multipleChoice",
-                    //         "question": "What is the capital of India?",
-                    //         "options": [
-                    //             "Mumbai",
-                    //             "Delhi",
-                    //             "Chennai",
-                    //             "Kolkata"
-                    //         ]
-                    //     },
-                    //     {
-                    //         "q_id": 2,
-                    //         "type": "multipleChoice",
-                    //         "question": "Which language runs in the browser?",
-                    //         "options": [
-                    //             "Java",
-                    //             "Python",
-                    //             "JavaScript",
-                    //             "C++"
-                    //         ]
-                    //     },
-                    //     {
-                    //         "q_id": 3,
-                    //         "type": "shortAnswer",
-                    //         "question": "Who invented Node.js?",
-                    //         "options": []
-                    //     },
-                    //     {
-                    //         "q_id": 4,
-                    //         "type": "shortAnswer",
-                    //         "question": "What does HTML stand for?",
-                    //         "options": []
-                    //     }
-                    // ]
-                
             })
         });
         const Id = await res.json();

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { MdCheckBoxOutlineBlank } from "react-icons/md";
+import { FaRegCircle } from "react-icons/fa";
 import "./Choice.css"
 function Choice(props) {
 
@@ -17,7 +18,7 @@ function Choice(props) {
 
             {optionList.map((option, index) =>
                 <div className="Option"> 
-                    <MdCheckBoxOutlineBlank className="Box" />
+                    <FaRegCircle  className="Box" />
                     <input placeholder={option} value={optionList[index]} onChange={(e) =>{
 
                     const updatedOptionList = [...optionList];
@@ -32,6 +33,7 @@ function Choice(props) {
                     }} ></input>
                     <button className="CrossMark" onClick={(e)=>{
                         e.preventDefault();
+                        if (optionList.length < 2) return;
                         const updatedOptionList = optionList.filter((_, i) => i !== index);
                         props.setQuestions (prev => prev.map((q) =>
                         q.q_id === props.question.q_id

@@ -1,0 +1,65 @@
+.Select {
+    position: relative;
+    margin: 0px 2em;
+}
+
+.Select .Options {
+    border-bottom-left-radius: var(--primary-border-radius);
+    border-bottom-right-radius: var(--primary-border-radius);
+    display: flex;
+    align-items: center;
+    margin-top: 2px;
+    transform: translateY(-10px);
+    max-height: 0px;
+    opacity: 0;
+    transition: transform 0.3s ease,
+                max-height 0.3s ease, 
+                opacity 0.3s ease;
+    border-color: var(--primary-border-color);
+    border-width: 1px;
+    border-style: solid;
+    overflow: hidden;
+    position: absolute;
+    width: 100%;
+    background-color: black;
+}
+
+.Select .Options.Open {
+    transform: translateY(0);
+    max-height: 1000px;
+    opacity: 1;
+}
+
+.Select .Options p {
+    display: block;
+    margin: 0px;
+    padding: 0.3em 0.2em;
+    width: 100%;
+    border: none;
+    box-sizing: border-box;
+}
+
+.Select .Options p:hover {
+    background-color: var(--primary-border-color);
+    cursor: pointer;
+    color: black;
+}
+
+.Select button {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.BorderBtm {
+    border-bottom: 1px solid var(--primary-border-color);
+    border-radius: var(--primary-border-radius)
+                    var(--primary-border-radius)
+                     0 
+                     0;
+}
+
+.hidden {
+    display: none;
+}

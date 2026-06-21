@@ -9,6 +9,7 @@
     font-size: 2em;
     background-color: var(--primary-btn-color);
     border: none;
+    color: black;
 }
 
 .Navbar button:hover {

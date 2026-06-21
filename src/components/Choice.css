@@ -14,7 +14,8 @@
 .Option {
     display: flex;
     width: 95%;
-    margin: 10px 1em;
+    margin: 8px 1em;
+    align-items: center;
 }
 
 .Option button {
@@ -26,14 +27,15 @@
 .Option input {
     margin-left: 1em;
     border: none;
-    border-bottom: 2px dotted black;
+    border-bottom: 1px dotted var(--primary-border-color);
     outline: none;
     margin-right: auto;
-
+    background-color: transparent;
+    color: white;
 }
 
 .Option .Box {
-    font-size: 1rem;
+
 }
 
 button:hover {
