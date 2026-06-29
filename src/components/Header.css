@@ -3,7 +3,7 @@ header {
     justify-content: space-between;
     align-items: center;
     margin: 10px;
-    border: 2px solid var(--primary-border-color);
+    border: 1px solid transparent;
     padding: 10px 10%; 
     border-radius: var(--primary-border-radius);
     position: fixed;
@@ -11,6 +11,8 @@ header {
     left: 10px;
     right: 10px;
     background-color: black;
+    box-shadow: 0px -10px black;
+    background: var(--gradient-border-bg);
 }
 
 header button {

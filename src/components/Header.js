@@ -32,7 +32,11 @@ function Header (props) {
 
         for (const question of props.Questions) {
             if (question.question.trim() === "") {
-                inputRef.current[question.q_id]?.focus();
+                const el = inputRef.current[question.q_id];
+                if (el) {
+                    el.focus();
+                    el.style.borderColor = "red";
+                }
                 return;
             }
 

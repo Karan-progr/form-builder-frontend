@@ -5,8 +5,10 @@
 }
 
 .Successfull h1 {
-    border: 2px solid var(--primary-border-color);
+    border: 2px solid transparent;
     padding: 2em;
     border-radius: var(--primary-border-radius);
     background-color: var(--primary-border-color);
+    background: var(--gradient-border-bg);
+    box-shadow: 2px 2px 10px 0px var(--primary-border-color);
 }

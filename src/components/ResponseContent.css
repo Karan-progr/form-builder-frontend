@@ -1,8 +1,9 @@
 .ResponseThumbnail{
     display: grid;
     grid-template-columns: "1fr 1fr 1fr";
-    grid-template-areas: "uid uid uid"
-                        "date time resId";
+    grid-template-areas: "uid uid exp"
+                        "date time resId"
+                        "qpa qpa qpa";
     border: 2px solid var(--primary-border-color);
     margin: 1em 0px;
     padding: 0.5em;
@@ -26,4 +27,50 @@
 
 .time{
     grid-area: time;
+}
+
+.expandBtn {
+    grid-area: exp;
+    border: none;
+    width: 5em;
+    justify-self: end;
+}
+
+.QplusA {
+    display: grid;
+    grid-template-columns: 1fr 12fr;
+    grid-template-areas: "qno ques"
+                            "qno ans";
+
+}
+
+.QplusA .answer {
+    grid-area: ans;
+    margin: 0px;
+    margin-left: 1em;
+}
+
+.QplusA .question, .qno {
+    margin: 0.4em;
+    color: var(--primary-border-color);
+}
+
+.PrivateKeyErr{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    place-items: center;
+    height: 60vh;
+    color: rgba(255, 255, 255, 0.499);
+}
+
+.BriefResponse {
+    grid-area: qpa;
+    max-height: 0;
+    transition: max-height 0.5s ease;
+    overflow: hidden;
+}
+
+.BriefResponse.expand {
+    max-height: 1000px;
 }

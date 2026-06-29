@@ -4,10 +4,12 @@
     grid-template-areas: "Q-no Q"
                         "Ans Ans";
     margin: 10px;
-    border: solid var(--primary-border-color);
-    border-width: 1px 1px 10px 10px;
+    border: solid transparent;
+    border-width: 1px 1px 1px 10px;
     padding: 20px;
     border-radius: var(--primary-border-radius);
+
+    background: var(--gradient-border-bg);
 }
 
 .Question .Qno {
@@ -41,11 +43,11 @@
     padding: 3px;
     background-color: var(--primary-btn-color);
     border: 1px solid black;
-    box-shadow: 1px 1px 5px 0px;
-    transition: all 0.5s ease;
+    transition: all 0.2s ease;
     font-size: 1.5em;
     border-radius: 5px;
     align-self: flex-end;
+    color: black;
 }
 
 .QAndA {
@@ -54,22 +56,23 @@
 }
 
 .SubmitBtn:hover {
-    transform: scale(1.1);
+    transform: scale(1.05);
     cursor: pointer;
 }
 
 .Name {
     width: 10rem;
     border: none;
-    border-bottom: 1px dotted black;
+    border-bottom: 1px dotted var(--primary-border-color);
     margin-left: 1em;
     font-size: 1.2em;
     background-color: transparent;
+    color: inherit;
 }
 
 .Name:focus {
     outline: none;
-    border-bottom: 2px solid black;
+    border-bottom: 2px solid var(--primary-border-color);
 }
 
 .QAndA .box {
@@ -84,12 +87,27 @@
 .QAndA input {
     height: 1.2em;
     margin: 8px;
+    color: inherit;
+    border-bottom: 2px dotted var(--primary-border-color);
 }
 
 .QAndA label:hover {
     cursor: pointer;
 }
 
-.QAndA input:hover {
+
+.QAndA .CheckBox {
+    background-color: black;
+    appearance: none;
+    border: 2px solid var(--primary-border-color);
+    border-radius: 50%;
+    border-style: solid;
+}
+
+.CheckBox:checked {
+    background-color: rgb(255, 255, 255);
+}
+
+.CheckBox:hover {
     cursor: pointer;
 }

@@ -10,6 +10,22 @@ function QAndA (props) {
     const navigate = useNavigate();
 
     async function handleSubmit() {
+
+        console.log (props.FormId);
+
+
+        if (userName.trim() === ""){
+            alert("Name is Mandatory");
+            return;
+        }
+
+        for (const answer of props.Answers) {
+            console.log (answer)
+            if (answer.answer.trim() === ""){
+                alert("Fill all the answers")
+                return;
+            }
+        }
         
         const res = await fetch(`${ API_URL }/submit-response`,
             {
@@ -18,7 +34,7 @@ function QAndA (props) {
                     "Content-Type":"application/json"
                 },
                 body: JSON.stringify({
-                    user_id:userName,
+                    user_name:userName,
                     form_id:props.FormId,
                     answers:props.Answers,
                 })
@@ -34,7 +50,7 @@ function QAndA (props) {
 
         <form className='QAndA'>
 
-            <input className='Name' placeholder='Name / Uid' 
+            <input className='Name' placeholder='Name' 
             onChange={(e) => { setUserName(e.target.value) }} ></input>
 
             {props.Questions.map( (Question, index) => 
@@ -65,7 +81,8 @@ function QAndA (props) {
                                                 :answer
                                             )
                                         )
-                                        }} ></input>
+                                        }} 
+                                        className='CheckBox'></input>
                                         <label className='box' htmlFor={`fjdh38r82${Question.q_id}${index}`}>{option}</label>
                                     </>
                                 )

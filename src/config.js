@@ -1,5 +1,6 @@
-const API_URL = "https://administrator-bone-newark-providence.trycloudflare.com"
+const API_URL = "https://zoo-internationally-zone-christ.trycloudflare.com"
 
-// "https://templates-devices-winston-claimed.trycloudflare.com";
+// https://certification-dozen-complimentary-employed.trycloudflare.com
+
 
 export default API_URL;

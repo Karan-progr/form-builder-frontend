@@ -17,18 +17,29 @@ function Question (props) {
             props.setQuestions(prev => 
                 prev.map(q =>
                     q.q_id === props.question.q_id
-                    ?{...q, question:e.target.value, type:props.question.type, options:[]}
+                    ?{...q, question:e.target.value, type:props.question.type}
                     :q
                 )
             )
         } ref={(el) => {
             props.inputRef.current[props.question.q_id] = el;
-        }}></textarea>
-        <Select options={["Short Answer", "Multiple Choice"] } value = {props.question.type} onChange = {(type) => {
+        }}
+        onInput={(e) => {
+            e.target.style.height = "auto"
+            e.target.style.height = e.target.scrollHeight + "px";
+        }}
+        ></textarea>
+        <Select options={["Short Answer", "Multiple Choice"] } value = {props.question.type === "shortAnswer"
+            ?"Short Answer"
+            :"Multiple Choice"
+        } onChange = {(type) => {
             props.setQuestions(prev => 
                 prev.map(q =>
                     q.q_id === props.question.q_id
-                    ?{...q, type:type}
+                    ?{...q, type: type==="Short Answer"
+                        ?"shortAnswer"
+                        :"multipleChoice"
+                    }
                     :q
                 )
             )

@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
-import QAndA from "../components/QAndA";
+import QAndA from "./src/components/QAndA";
 import "./GetForm.css"
 import { useParams } from "react-router-dom";
-import API_URL from "../config";
+import API_URL from "./src/config";
 function ShowResponse() {
 
     const { FormId } = useParams();

@@ -7,9 +7,11 @@
     gap: 5px;
     padding-left: 0px;
     margin: 10px;
-    border: solid var(--primary-border-color);
+    border: solid transparent;
     border-width: 1px 1px 1px 10px;
     border-radius: var(--primary-border-radius);
+
+    background: var(--gradient-border-bg);
 
     opacity: 0;
     transform: translateY(100px);
@@ -34,10 +36,9 @@
 }
 
 .QuestionCard textarea {
-    height: 2em;
     background-color: rgba(128, 128, 128, 0.233);
     border: none;
-    border-bottom: 1px solid black;
+    border-bottom: 1px solid var(--primary-border-color);
     padding: 0.5em;
     font-size: 1.4em;
     grid-area: Q;
@@ -50,7 +51,7 @@
 }
 
 .QuestionCard p {
-    border-bottom: 2px dotted black;
+    border-bottom: 2px dotted var(--primary-border-color);
     width: 80%;
     margin-left: 1rem;
     grid-area: Ans;

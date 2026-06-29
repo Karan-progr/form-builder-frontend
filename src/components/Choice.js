@@ -30,7 +30,9 @@ function Choice(props) {
                         ?{...q, options:updatedOptionList}
                         :q
                     ))
-                    }} ></input>
+                    }} onClick={
+                        (e) => e.target.select()
+                    }></input>
                     <button className="CrossMark" onClick={(e)=>{
                         e.preventDefault();
                         if (optionList.length < 2) return;

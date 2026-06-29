@@ -1,0 +1,12 @@
+.PageNotFound {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 70vh;
+    justify-content: center;
+}
+
+
+.PageNotFound h1:first-child {
+    font-size: 10em;
+}

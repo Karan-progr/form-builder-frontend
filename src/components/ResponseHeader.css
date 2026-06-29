@@ -1,0 +1,21 @@
+.ResponseHeader .title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2em;
+    flex-wrap: wrap;
+}
+
+.ResponseHeader input {
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid var(--primary-border-color);
+    outline: none;
+    color: inherit;
+    margin-left: auto;
+    min-width: 300px;
+}
+
+.ResponseHeader button {
+    border: none;
+}

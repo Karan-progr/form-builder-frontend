@@ -1,6 +1,7 @@
 .Select {
     position: relative;
     margin: 0px 2em;
+    min-width: 5em;
 }
 
 .Select .Options {

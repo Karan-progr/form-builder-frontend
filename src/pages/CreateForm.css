@@ -48,11 +48,12 @@
 }
 
 .CreateForm .FormDetails {
-    border: solid var(--primary-border-color);
+    border: solid transparent;
     border-width: 10px 1px 1px 1px;
     border-radius: var(--primary-border-radius);
     display: flex;
     flex-direction: column;
     margin: 10px;
     width: calc(100% - 20px);
+    background: var(--gradient-border-bg);
 }
