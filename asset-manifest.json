@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/form-builder-frontend/static/css/main.6edbde47.css",
+    "main.js": "/form-builder-frontend/static/js/main.f4c4085f.js",
+    "static/js/453.5977123b.chunk.js": "/form-builder-frontend/static/js/453.5977123b.chunk.js",
+    "index.html": "/form-builder-frontend/index.html",
+    "main.6edbde47.css.map": "/form-builder-frontend/static/css/main.6edbde47.css.map",
+    "main.f4c4085f.js.map": "/form-builder-frontend/static/js/main.f4c4085f.js.map",
+    "453.5977123b.chunk.js.map": "/form-builder-frontend/static/js/453.5977123b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6edbde47.css",
+    "static/js/main.f4c4085f.js"
+  ]
+}
